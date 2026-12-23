@@ -1,5 +1,4 @@
-# Cars-Mod-BK35Lab-issues
-Bug reports and issue tracker for UrbanDrive: Modern Vehicles &amp; 3D Radio (Minecraft 26.3 / NeoForge).
+
 # Cars-Mod-BK35Lab: Modern Vehicles & 3D Radio — Issue Tracker
 
 This repository is used **exclusively for bug reports and issue tracking**. Source code is **All Rights Reserved** and is not hosted publicly.
