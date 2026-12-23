@@ -19,7 +19,7 @@ assignees: ''
 Briefly describe what happened (e.g., vehicle movement glitch, 3D radio audio issue, crash on launch).
 
 **Environment / Thông tin phiên bản**
-- UrbanDrive jar version: e.g., `1.0.0` (`camrycar-1.0.0-mc26.3-neoforge.jar`)
+- UrbanDrive jar version: e.g., `1.0.0` (`cars-mod-bk35lab-mc26.3-neoforge.jar`)
 - Minecraft & NeoForge version: e.g., `26.3` / `26.3.0.119`
 - Mode: Singleplayer / LAN / Dedicated Server
 - Vehicle involved (if applicable): e.g., `Camry 2022 CSGT`, `VinFast VF 9`, `Mini Cargo Truck`, `Motorbike`
